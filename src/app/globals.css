@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0D0D0F;
+  --color-accent: #C6FF3D;
+  --color-text: #F5F5F0;
+  --color-muted: #8A8A8F;
+  --color-border: #26262A;
+
+  --font-display: var(--font-big-shoulders), sans-serif;
+  --font-sans: var(--font-bricolage), sans-serif;
+  --font-mono: var(--font-dm-mono), monospace;
+}
+
+:root {
+  --color-background: #0D0D0F;
+  --color-accent: #C6FF3D;
+  --color-text: #F5F5F0;
+  --color-muted: #8A8A8F;
+  --color-border: #26262A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* Selection */
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-background);
+}
+
+/* Custom utilities */
+.glow-accent {
+  box-shadow: 0 0 20px rgba(198, 255, 61, 0.15);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-text) 60%, var(--color-muted) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Lenis smooth scrolling support */
+html.lenis,
+html.lenis-body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}

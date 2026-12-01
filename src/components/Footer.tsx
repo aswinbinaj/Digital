@@ -92,12 +92,13 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 font-sans text-xs text-muted">
               <li>
-                <span className="block text-text font-medium">Direct Office:</span>
-                hello@ashex.digital
-              </li>
-              <li>
-                <span className="block text-text font-medium">Growth Hot-line:</span>
-                +1 (800) 555-0199
+                <span className="block text-text font-medium">Email:</span>
+                <a
+                  href="mailto:hello@ashex.in"
+                  className="hover:text-accent transition-colors"
+                >
+                  hello@ashex.in
+                </a>
               </li>
             </ul>
           </div>
